@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Highway & FASTag Voice Agent | Bhanu Sree</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    .card {
+      background: #1e293b;
+      padding: 32px;
+      border-radius: 16px;
+      max-width: 600px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    h1 { color: #38bdf8; margin-bottom: 10px; }
+    p { color: #cbd5e1; line-height: 1.6; }
+    .badge {
+      display: inline-block;
+      background: #0284c7;
+      color: white;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Intelligent Transportation Systems • AI Voice Demo</span>
+    <h1>Highway & FASTag Voice Assistant</h1>
+    <p>
+      Click the microphone widget in the bottom-right corner to talk live in 
+      <strong>Telugu, Hindi, English, Tamil, or Marathi</strong> about Free-Flow tolling, 
+      blacklisted FASTags, or toll disputes.
+    </p>
+  </div>
+
+  <!-- Replace YOUR_AGENT_ID_HERE with your ElevenLabs Agent ID -->
+  <elevenlabs-convai agent-id="YOUR_AGENT_ID_HERE"></elevenlabs-convai>
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+</body>
+</html>
