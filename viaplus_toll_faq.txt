@@ -1,0 +1,23 @@
+INDIAN HIGHWAY FREE-FLOW & FASTAG DRIVER SUPPORT GUIDE
+
+1. Multi-Lane Free-Flow (MLFF) Barrier-Free Tolling
+- What is Free-Flow Tolling: On modern highways like Delhi-Jaipur and Chennai-Delhi pilots, there are no physical toll barriers or boom gates. Vehicles drive at normal highway speed under overhead gantries.
+- How Toll is Deducted: Overhead RFID readers scan the vehicle's FASTag while Automated License Plate Recognition (ALPR) cameras capture the number plate. The toll fee is automatically deducted from the linked FASTag wallet.
+- Safety Rule: Drivers must never stop or slow down suddenly under overhead toll gantries.
+
+2. Low Balance & Blacklisted FASTag Rules
+- Why a FASTag gets Blacklisted: A FASTag is blacklisted if the wallet balance drops below the minimum threshold, if KYC verification is incomplete, or if the tag is reported lost/damaged.
+- How to Reactivate: Recharge the FASTag immediately using any UPI app (PhonePe, Google Pay, Paytm) or the issuing bank's portal.
+- Activation Time: After recharging, it takes 30 to 60 minutes for the status to update across highway toll servers.
+- Penalty Warning: Crossing a toll plaza with a blacklisted or low-balance FASTag can result in a double toll fee or an e-challan penalty.
+
+3. Unpaid Toll Grace Period (Pay-by-Plate)
+- If a vehicle passes through a barrier-free toll gantry without a valid FASTag or with insufficient balance, the driver has a 24 to 48-hour grace period to pay the toll online using their vehicle registration number before late fees apply.
+
+4. Wrong Deduction or Double Toll Charge Disputes
+- If a driver is charged twice or charged for a plaza they did not cross, they can raise a dispute within 15 days of the transaction.
+- Required Details: Vehicle Registration Number, Toll Plaza Name, Date and Time of crossing, and FASTag Issuing Bank name.
+- Refunds for verified wrong deductions are usually credited back to the FASTag wallet within 5 to 7 working days.
+
+5. Emergency Highway Support
+- For roadside breakdowns, accidents, ambulance, or crane assistance on Indian National Highways, call the 24x7 NHAI Toll-Free Helpline at 1033.
